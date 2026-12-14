@@ -1,6 +1,7 @@
 # Steven Bustos
 
 [![Site](https://img.shields.io/badge/CV-stvnbvsts.github.io-303446?style=flat-square&labelColor=8caaee)](https://stvnbvsts.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-stvnbvsts-303446?style=flat-square&labelColor=85c1dc)](https://www.linkedin.com/in/stvnbvsts/)
 [![YouTube](https://img.shields.io/badge/YouTube-@StvnBvsts-303446?style=flat-square&logo=youtube&logoColor=white&labelColor=e78284)](https://www.youtube.com/@StvnBvsts)
 [![Instagram](https://img.shields.io/badge/Instagram-@stvn.bsts-303446?style=flat-square&logo=instagram&logoColor=white&labelColor=f4b8e4)](https://www.instagram.com/stvn.bsts/)
 
