@@ -1,36 +1,24 @@
-![Purple gig poster with Steve’s name and an electric guitar](assets/steve-gig-poster.webp)
+# Steve Bustos
 
-# Hi, I’m Steve
+```console
+$ whoami
+steve: developer at CHECK24, PHP by day, Go by night
+$ cat now.txt
+building gigtape · riding gravel · learning In Flames riffs
+```
 
-I’m a software developer and a frustrated musician. I build small tools for things I keep doing by hand. Sometimes the tool even saves time.
+Software Developer at [CHECK24](https://www.check24.de/) in Germany. I work mostly in PHP.
+I build small tools for the things I keep doing by hand.
 
-[Dotfiles](https://github.com/stvnbvsts/dotfiles#readme) · [Personal site](https://stvnbvsts.github.io/)
+[CV / site](https://stvnbvsts.github.io/) · [YouTube](https://www.youtube.com/@StvnBvsts) · [Instagram](https://www.instagram.com/stvn.bsts/)
 
-## Gigtape
+### Now
 
-I built Gigtape because before a gig, I wanted to listen to the songs the band had actually been playing on tour. It turns setlist.fm data into Spotify playlists. There’s a Go API and CLI, plus a Vue web app. [Explore Gigtape](https://github.com/stvnbvsts/gigtape#readme)
+- Learning Go by building [Gigtape](https://github.com/stvnbvsts/gigtape#readme). It turns setlist.fm setlists into Spotify playlists, with a Go API, a CLI and a Vue web app.
 
-<details>
+### Tools I use and maintain
 
-<summary>Sample playlist from In Flames at Wacken 2026</summary>
+- [dotfiles](https://github.com/stvnbvsts/dotfiles#readme): a chezmoi setup with separate work and personal contexts
+- [boringaf-zsh-theme](https://github.com/stvnbvsts/boringaf-zsh-theme#readme): my Zsh prompt
 
-Four tracks from the set, in show order.
-
-1. Colony
-2. Cloud Connected
-3. Only for the Weak
-4. Take This Life
-
-[Full setlist on setlist.fm](https://www.setlist.fm/setlist/in-flames/2026/infield-faster-stage-wacken-germany-734cbaf9.html)
-
-</details>
-
-## Away from the keyboard
-
-I like spending time with my family, taking my Canon out on walks, and riding my gravel bike. I commute by bike when the weather cooperates and play guitar or bass when I have the energy. I support FC Bayern and América de Cali.
-
-I’ve been digging into the Gothenburg death metal sound lately. In Flames, Trivium, and Black Sabbath share listening time with Pastor López and vallenato. I’ve made it to Wacken and Rock al Parque. Hellfest is still on the list.
-
-## On repeat
-
-Candlemass — [*Nightfall*](https://peaceville.bandcamp.com/album/nightfall)
+<sub>Away from the keyboard: guitar, gravel bike, walks with my Canon, Gothenburg metal.</sub>
