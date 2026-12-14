@@ -4,7 +4,9 @@ The personal site ([stvnbvsts.github.io](https://stvnbvsts.github.io/)) is the l
 
 ## Kept
 
-- **Terminal block.** A `whoami` / `cat now.txt` code block at the top. It matches the dotfiles and Zsh theme, is plain text, and can't break. Update the `now.txt` line when focus changes.
+- **Terminal block.** A `whoami` / `cat now.txt` code block at the top. It matches the dotfiles and Zsh theme, is plain text, and can't break. Update the `now.txt` line when focus changes. The prompt string `stvnbvsts@stvnbvsts ~ $` matches the personal site.
+- **Catppuccin Frappé badges.** The CV, YouTube and Instagram links are static shields.io badges in the same palette as the personal site. They are static, so they don't depend on stats services.
+- **Personal info lives here.** Interests and hobbies moved from the personal site to this README, so the site can stay a professional CV.
 
 ## Dropped
 
